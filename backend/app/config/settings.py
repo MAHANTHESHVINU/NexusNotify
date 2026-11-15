@@ -9,15 +9,15 @@ class Settings(BaseSettings):
 
     API_PREFIX: str = "/api/v1"
 
-    DATABASE_URL: str
+    DATABASE_URL: str = "sqlite:///./nexusnotify.db"
 
-    OLLAMA_HOST: str | None = None
-    LLM_PROVIDER: str
-    GROQ_API_KEY: str
-    LLM_MODEL: str
-    EMBEDDING_MODEL: str
+    OLLAMA_HOST: str | None = "http://localhost:11434"
+    LLM_PROVIDER: str = "ollama"
+    GROQ_API_KEY: str = ""
+    LLM_MODEL: str = "llama3.2"
+    EMBEDDING_MODEL: str = "nomic-embed-text"
 
-    DATASET_PATH: str
+    DATASET_PATH: str = "../datasets"
 
     LOG_LEVEL: str = "INFO"
 
