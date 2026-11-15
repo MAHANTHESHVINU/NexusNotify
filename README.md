@@ -1,10 +1,16 @@
-# 🤖 NexusNotify
+# 🔔 NexusNotify
 
 <div align="center">
 
-### 🧠 AI-Powered Personalized Notification Intelligence System
+### AI-powered notification intelligence
 
-*Classify • Prioritize • Explain • Protect*
+**Less noise. More signal. Better decisions.**
+
+Built for the **HackerRank Orchestrate Hackathon**
+
+[![HackerRank Orchestrate Hackathon](https://img.shields.io/badge/HackerRank-Orchestrate%20Hackathon-00EA64?style=for-the-badge&logo=hackerrank&logoColor=000)](https://www.hackerrank.com/)
+[![Live Demo](https://img.shields.io/badge/Explore-Live%20Dashboard-6C47FF?style=for-the-badge&logo=vercel&logoColor=white)](https://nexus-notify-delta.vercel.app/)
+[![API](https://img.shields.io/badge/API-Swagger%20Docs-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://nexusnotify.onrender.com/docs)
 
 ![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -19,180 +25,66 @@
 
 ---
 
-## 🌍 Live Demo
+> **The challenge:** make high-volume messaging easier to manage without burying the important or risky messages. NexusNotify combines notification classification, prioritization, phishing detection, and explainable decisions in one dashboard.
+
+<div align="center">
+
+| 🧭 CLASSIFY | 🎯 PRIORITIZE | 🛡️ PROTECT | 💡 EXPLAIN |
+|:---:|:---:|:---:|:---:|
+| Understand message intent | Surface what matters | Flag suspicious content | Show evidence behind decisions |
+
+</div>
+
+## 🚀 Try the live project
 
 | Service | URL |
 |----------|-----|
-| 🚀 Frontend | **https://nexus-notify-delta.vercel.app/** |
-| ⚡ Backend API | **https://nexusnotify.onrender.com** |
-| 📚 Swagger Docs | **https://nexusnotify.onrender.com/docs** |
+| Dashboard | [nexus-notify-delta.vercel.app](https://nexus-notify-delta.vercel.app/) |
+| Backend API | [nexusnotify.onrender.com](https://nexusnotify.onrender.com) |
+| Interactive API docs | [Swagger UI](https://nexusnotify.onrender.com/docs) |
 
 ---
 
-# 📖 Overview
+## 🧠 How it works
 
-NexusNotify is an AI-powered notification intelligence platform that analyzes incoming notifications, predicts their importance, detects phishing attempts, and provides explainable AI decisions with supporting evidence.
+NexusNotify analyzes message context and history, scores key signals, and produces an actionable decision. Related messages can be retrieved as evidence, and an LLM can review lower-confidence predictions.
 
-The system combines:
-
-- 🤖 Large Language Models (Groq Llama 3.3)
-- 🧠 Rule-Based Decision Engine
-- 🔍 Semantic Retrieval
-- 📊 Interactive Analytics Dashboard
-- 📚 Explainable AI
-
-to reduce notification fatigue while ensuring important messages are never missed.
-
----
-
-# ✨ Features
-
-✅ AI Notification Classification
-
-✅ Phishing Detection
-
-✅ Personalized Notification Prioritization
-
-✅ Groq LLM Reasoning Engine
-
-✅ Explainable AI with Evidence Retrieval
-
-✅ Analytics Dashboard
-
-✅ Search & Filter Notifications
-
-✅ REST APIs with Swagger Documentation
-
-✅ Production Deployment
-
----
-
-# 🏗 Architecture
-
-```text
-                  📱 Notification Dataset
-                            │
-                            ▼
-               🧩 Context Builder Pipeline
-                            │
-                            ▼
-                ⚙ Feature Extraction Engine
-                            │
-                            ▼
-              🧠 Rule-Based Decision Engine
-                            │
-                            ▼
-          🔍 Semantic Evidence Retrieval
-                            │
-                            ▼
-              🤖 Groq LLM Reasoning Engine
-                            │
-                            ▼
-                📄 Prediction Generator
-                            │
-                            ▼
-                 ⚡ FastAPI REST API
-                            │
-                            ▼
-         ⚛ React + TypeScript Dashboard
+```mermaid
+flowchart LR
+    A[Messages & history] --> B[Context builder]
+    B --> C[Feature extraction]
+    C --> D[Rule-based decision]
+    D --> E[Evidence retrieval]
+    E --> F[Optional LLM review]
+    F --> G[Explainable prediction]
+    G --> H[FastAPI]
+    H --> I[React dashboard]
 ```
 
----
+### 🏆 Hackathon build
 
-# 🛠 Tech Stack
+This project was created for the **HackerRank Orchestrate Hackathon**: an end-to-end exploration of how AI and clear evidence can help people navigate noisy notification streams. The HackerRank badge above identifies the event inspiration; it does not imply a HackerRank endorsement.
 
-## 💻 Frontend
+## ✨ What it does
 
-- ⚛ React
-- 🔷 TypeScript
-- ⚡ Vite
-- Axios
-- Recharts
-
-## ⚙ Backend
-
-- 🐍 Python
-- ⚡ FastAPI
-- Pandas
-- NumPy
-- Scikit-learn
-- Pydantic
-- SQLAlchemy
-
-## 🤖 AI & Machine Learning
-
-- Groq Llama 3.3 70B
-- Semantic Embeddings
-- Cosine Similarity
-- Rule-Based Decision Engine
-- Explainable AI
+| Capability | What you get |
+|---|---|
+| Message understanding | Classifies notification type and extracts decision features |
+| Actionable prioritization | Recommends actions such as notify, ignore, suppress, block, or summarize |
+| Phishing and spam signals | Helps identify suspicious and low-value messages |
+| Explainable results | Provides a reason, confidence score, and supporting evidence |
+| Analytics dashboard | Explore metrics, predictions, charts, and message details |
+| LLM review | Optional review for lower-confidence decisions |
 
 ---
 
-# 📊 Dashboard
+## 🧰 Built with
 
-The analytics dashboard provides:
-
-- 📈 Accuracy
-- 🎯 Precision
-- 📊 Recall
-- 🏆 F1 Score
-- 📩 Notification Predictions
-- 🤖 AI Decision Panel
-- 🔎 Search & Filtering
-- 📚 Evidence Retrieval
-- 📉 Confidence Distribution
-- 📊 Notification Type Analytics
-
----
-
-# 📈 AI Workflow
-
-```text
-Notification
-
-      │
-
-      ▼
-
-Context Builder
-
-      │
-
-      ▼
-
-Feature Extraction
-
-      │
-
-      ▼
-
-Rule-Based Prediction
-
-      │
-
-      ▼
-
-Semantic Retrieval
-
-      │
-
-      ▼
-
-Groq LLM
-
-      │
-
-      ▼
-
-Final Prediction
-
-      │
-
-      ▼
-
-Dashboard Visualization
-```
+| Frontend | Backend & AI |
+|---|---|
+| React 19, TypeScript, Vite | Python, FastAPI, Pydantic |
+| Axios, Recharts, Tailwind CSS | Pandas, NumPy, scikit-learn |
+| Vercel | Render, Groq / Ollama integrations |
 
 ---
 
@@ -256,7 +148,7 @@ NexusNotify
 ## Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/NexusNotify.git
+git clone https://github.com/MAHANTHESHVINU/NexusNotify.git
 
 cd NexusNotify
 ```
