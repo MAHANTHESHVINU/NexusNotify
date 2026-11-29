@@ -1,111 +1,111 @@
 message_id,action,message_type,reason,confidence,evidence_message_ids
-msg_023,notify,business_update,The trained classifier reads this as business update content and suggests notify.,0.2805,
-msg_091,mute,scam,The trained classifier reads this as scam content and suggests mute.,0.4709,
-msg_090,digest,unknown,The trained classifier reads this as unknown content and suggests digest.,0.2697,
-msg_048,mute,personal,The trained classifier reads this as personal content and suggests mute.,0.1951,
-msg_040,mute,greeting,The trained classifier reads this as greeting content and suggests mute.,0.3893,
-msg_075,notify,spam,The trained classifier reads this as spam content and suggests notify.,0.3216,
-msg_005,digest,event,The trained classifier reads this as event content and suggests digest.,0.1809,
-msg_104,digest,unknown,The trained classifier reads this as unknown content and suggests digest.,0.2623,
-msg_069,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.7194,
-msg_107,mute,scam,The trained classifier reads this as scam content and suggests mute.,0.3662,
-msg_070,notify,scam,The trained classifier reads this as scam content and suggests notify.,0.1888,
-msg_003,notify,business_update,The trained classifier reads this as business update content and suggests notify.,0.4814,
-msg_099,digest,scam,The trained classifier reads this as scam content and suggests digest.,0.2161,
-msg_008,digest,business_update,The trained classifier reads this as business update content and suggests digest.,0.3047,
-msg_092,digest,business_update,The trained classifier reads this as business update content and suggests digest.,0.3027,
-msg_060,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.192,
-msg_004,notify,event,The trained classifier reads this as event content and suggests notify.,0.2592,
-msg_030,mute,promotion,The trained classifier reads this as promotion content and suggests mute.,0.3536,
-msg_045,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.1902,
-msg_052,mute,business_update,The trained classifier reads this as business update content and suggests mute.,0.2562,
-msg_009,digest,personal,The trained classifier reads this as personal content and suggests digest.,0.3342,
-msg_071,digest,personal,The trained classifier reads this as personal content and suggests digest.,0.2304,
-msg_016,mute,scam,The trained classifier reads this as scam content and suggests mute.,0.2095,
-msg_065,mute,spam,The trained classifier reads this as spam content and suggests mute.,0.2841,
-msg_038,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.7,
-msg_086,mute,spam,The trained classifier reads this as spam content and suggests mute.,0.3696,
-msg_014,mute,spam,The trained classifier reads this as spam content and suggests mute.,0.2841,
-msg_094,digest,business_update,The trained classifier reads this as business update content and suggests digest.,0.2747,
-msg_029,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.4684,
-msg_105,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.4161,
-msg_002,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.2446,
-msg_010,digest,business_update,The trained classifier reads this as business update content and suggests digest.,0.478,
-msg_078,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.7524,
-msg_013,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.1801,
-msg_018,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.6259,
-msg_044,mute,scam,The trained classifier reads this as scam content and suggests mute.,0.1802,
-msg_032,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.2484,
-msg_106,mute,scam,The trained classifier reads this as scam content and suggests mute.,0.2506,
-msg_006,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.1984,
-msg_109,notify,event,The trained classifier reads this as event content and suggests notify.,0.1851,
-msg_108,mute,spam,The trained classifier reads this as spam content and suggests mute.,0.3572,
-msg_019,mute,spam,The trained classifier reads this as spam content and suggests mute.,0.2938,
-msg_088,notify,personal,The trained classifier reads this as personal content and suggests notify.,0.1914,
-msg_056,notify,personal,The trained classifier reads this as personal content and suggests notify.,0.2317,
-msg_027,digest,promotion,The trained classifier reads this as promotion content and suggests digest.,0.3039,
-msg_050,notify,event,The trained classifier reads this as event content and suggests notify.,0.2592,
-msg_083,notify,personal,The trained classifier reads this as personal content and suggests notify.,0.1914,
-msg_063,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.1919,
-msg_033,digest,personal,The trained classifier reads this as personal content and suggests digest.,0.1986,
-msg_061,mute,greeting,The trained classifier reads this as greeting content and suggests mute.,0.5564,
-msg_020,mute,greeting,The trained classifier reads this as greeting content and suggests mute.,0.1772,
-msg_017,notify,personal,The trained classifier reads this as personal content and suggests notify.,0.177,
-msg_058,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.7653,
-msg_026,mute,spam,The trained classifier reads this as spam content and suggests mute.,0.3156,
-msg_047,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.1924,
-msg_046,notify,personal,The trained classifier reads this as personal content and suggests notify.,0.1825,
-msg_042,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.1797,
-msg_079,notify,scam,The trained classifier reads this as scam content and suggests notify.,0.2075,
-msg_098,digest,scam,The trained classifier reads this as scam content and suggests digest.,0.209,
-msg_037,notify,event,The trained classifier reads this as event content and suggests notify.,0.1819,
-msg_007,digest,event,The trained classifier reads this as event content and suggests digest.,0.2403,
-msg_085,mute,spam,The trained classifier reads this as spam content and suggests mute.,0.3696,
-msg_001,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.3008,
-msg_021,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.1991,
-msg_028,digest,spam,The trained classifier reads this as spam content and suggests digest.,0.2847,
-msg_012,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.6783,
-msg_064,mute,greeting,The trained classifier reads this as greeting content and suggests mute.,0.1725,
-msg_103,digest,unknown,The trained classifier reads this as unknown content and suggests digest.,0.2623,
-msg_031,digest,personal,The trained classifier reads this as personal content and suggests digest.,0.2187,
-msg_057,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.222,
-msg_087,notify,personal,The trained classifier reads this as personal content and suggests notify.,0.1914,
-msg_067,digest,urgent,The trained classifier reads this as urgent content and suggests digest.,0.1936,
-msg_039,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.2008,
-msg_082,notify,personal,The trained classifier reads this as personal content and suggests notify.,0.1914,
-msg_066,mute,promotion,The trained classifier reads this as promotion content and suggests mute.,0.3944,
-msg_049,digest,business_update,The trained classifier reads this as business update content and suggests digest.,0.3028,
-msg_015,mute,scam,The trained classifier reads this as scam content and suggests mute.,0.2225,
-msg_051,mute,promotion,The trained classifier reads this as promotion content and suggests mute.,0.3944,
-msg_097,digest,personal,The trained classifier reads this as personal content and suggests digest.,0.3487,
-msg_089,digest,unknown,The trained classifier reads this as unknown content and suggests digest.,0.2278,
-msg_053,mute,greeting,The trained classifier reads this as greeting content and suggests mute.,0.3459,
-msg_059,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.1934,
-msg_024,mute,promotion,The trained classifier reads this as promotion content and suggests mute.,0.3944,
-msg_072,mute,scam,The trained classifier reads this as scam content and suggests mute.,0.1679,
-msg_036,mute,business_update,The trained classifier reads this as business update content and suggests mute.,0.2666,
-msg_076,mute,business_update,The trained classifier reads this as business update content and suggests mute.,0.2562,
-msg_055,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.2235,
-msg_102,mute,scam,The trained classifier reads this as scam content and suggests mute.,0.2186,
-msg_080,digest,personal,The trained classifier reads this as personal content and suggests digest.,0.1758,
-msg_093,digest,business_update,The trained classifier reads this as business update content and suggests digest.,0.334,
-msg_034,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.7096,
-msg_035,digest,spam,The trained classifier reads this as spam content and suggests digest.,0.3138,
-msg_101,digest,scam,The trained classifier reads this as scam content and suggests digest.,0.2331,
-msg_041,notify,spam,The trained classifier reads this as spam content and suggests notify.,0.3431,
-msg_011,mute,greeting,The trained classifier reads this as greeting content and suggests mute.,0.5781,
-msg_110,mute,scam,The trained classifier reads this as scam content and suggests mute.,0.3735,
-msg_095,mute,scam,The trained classifier reads this as scam content and suggests mute.,0.3074,
-msg_074,mute,greeting,The trained classifier reads this as greeting content and suggests mute.,0.364,
-msg_073,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.6374,
-msg_054,notify,personal,The trained classifier reads this as personal content and suggests notify.,0.1809,
-msg_068,digest,personal,The trained classifier reads this as personal content and suggests digest.,0.215,
-msg_100,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.2933,
-msg_062,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.366,
-msg_096,digest,scam,The trained classifier reads this as scam content and suggests digest.,0.2282,
-msg_043,mute,forward,The trained classifier reads this as forward content and suggests mute.,0.8311,
-msg_077,notify,event,The trained classifier reads this as event content and suggests notify.,0.2595,
-msg_081,notify,personal,The trained classifier reads this as personal content and suggests notify.,0.1914,
-msg_025,notify,business_update,The trained classifier reads this as business update content and suggests notify.,0.4814,
-msg_084,mute,spam,The trained classifier reads this as spam content and suggests mute.,0.3696,
-msg_022,notify,urgent,The trained classifier reads this as urgent content and suggests notify.,0.2049,
+msg_023,digest,business_update,"Classified as business update; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.482,message_0243
+msg_091,mute,scam,"Classified as scam; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4871,message_0238
+msg_090,digest,personal,Classified as personal; digest is recommended from the message and recipient context.,0.3153,none
+msg_048,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4145,message_0097;message_0067
+msg_040,mute,greeting,"Classified as greeting; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.782,message_0136
+msg_075,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5386,message_0206;message_0205
+msg_005,digest,event,"Classified as event; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2243,message_0065;message_0066
+msg_104,mute,promotion,"Classified as promotion; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3293,message_0224;message_0050
+msg_069,mute,greeting,"Classified as greeting; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.6093,message_0080;message_0042
+msg_107,mute,scam,"Classified as scam; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3204,message_0263;message_0213
+msg_070,mute,scam,"The message combines a credential or payment request with suspicious urgency or a link, so it is muted as a likely scam.",0.82,message_0369;message_0213
+msg_003,notify,business_update,"Classified as business update; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4388,message_0400;message_0031
+msg_099,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4057,message_0227
+msg_008,digest,business_update,"Classified as business update; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4925,message_0072;message_0296
+msg_092,notify,business_update,"Classified as business update; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3665,message_0346
+msg_060,notify,event,"Classified as event; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3234,message_0284;message_0176
+msg_004,notify,event,"Classified as event; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4091,message_0246;message_0245
+msg_030,mute,promotion,"Classified as promotion; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.6877,message_0115;message_0335
+msg_045,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.565,message_0061;message_0400
+msg_052,notify,business_update,"Classified as business update; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4224,message_0286;message_0207
+msg_009,digest,scam,"Classified as scam; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3283,message_0074
+msg_071,digest,personal,"Classified as personal; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3092,message_0197
+msg_016,mute,scam,"Classified as scam; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4807,message_0024;message_0147
+msg_065,digest,business_update,"Classified as business update; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5278,message_0260;message_0261
+msg_038,mute,greeting,"Classified as greeting; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.6418,message_0132
+msg_086,notify,urgent,Classified as urgent; notify is recommended from the message and recipient context.,0.4511,none
+msg_014,mute,promotion,"Classified as promotion; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.6083,message_0258;message_0018
+msg_094,mute,spam,"Classified as spam; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.7381,message_0356;message_0223
+msg_029,mute,forward,"Classified as forward; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4417,message_0113;message_0095
+msg_105,mute,forward,"Classified as forward; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4215,message_0373;message_0233
+msg_002,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5847,message_0003;message_0041
+msg_010,digest,business_update,"Classified as business update; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.6101,message_0011;message_0242
+msg_078,mute,forward,Classified as forward; mute is recommended from the message and recipient context.,0.3974,none
+msg_013,digest,greeting,Classified as greeting; digest is recommended from the message and recipient context.,0.2647,none
+msg_018,mute,forward,"Classified as forward; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5598,message_0026;message_0102
+msg_044,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3557,message_0143
+msg_032,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2588,message_0119;message_0285
+msg_106,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.7164,message_0376;message_0234
+msg_006,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4616,message_0029;message_0044
+msg_109,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4403,message_0097;message_0067
+msg_108,mute,scam,"Classified as scam; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2707,message_0094;message_0093
+msg_019,mute,business_update,"Classified as business update; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2567,message_0277;message_0275
+msg_088,mute,promotion,Classified as promotion; mute is recommended from the message and recipient context.,0.3399,none
+msg_056,notify,personal,"Classified as personal; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2556,message_0359
+msg_027,digest,promotion,"Classified as promotion; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5127,message_0272;message_0033
+msg_050,notify,event,"Classified as event; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2831,message_0279;message_0278
+msg_083,notify,personal,Classified as personal; notify is recommended from the message and recipient context.,0.4318,none
+msg_063,notify,urgent,Classified as urgent; notify is recommended from the message and recipient context.,0.3687,none
+msg_033,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3131,message_0121
+msg_061,mute,greeting,"Classified as greeting; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.7653,message_0080;message_0042
+msg_020,notify,personal,Classified as personal; notify is recommended from the message and recipient context.,0.2152,none
+msg_017,mute,event,Classified as event; mute is recommended from the message and recipient context.,0.4319,none
+msg_058,mute,forward,"Classified as forward; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5767,message_0039;message_0241
+msg_026,digest,business_update,"Classified as business update; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4443,message_0032;message_0107
+msg_047,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4592,message_0001
+msg_046,mute,scam,"The message combines a credential or payment request with suspicious urgency or a link, so it is muted as a likely scam.",0.82,message_0148;message_0024
+msg_042,notify,event,"Classified as event; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2452,message_0058;message_0140
+msg_079,digest,personal,"Classified as personal; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2714,message_0369;message_0221
+msg_098,notify,personal,"Classified as personal; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2459,message_0168;message_0359
+msg_037,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4497,message_0001
+msg_007,mute,event,Classified as event; mute is recommended from the message and recipient context.,0.39,none
+msg_085,digest,business_update,Classified as business update; digest is recommended from the message and recipient context.,0.4189,none
+msg_001,notify,event,"Classified as event; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.246,message_0057;message_0139
+msg_021,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4676,message_0068;message_0098
+msg_028,mute,promotion,"Classified as promotion; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.7471,message_0034;message_0257
+msg_012,mute,greeting,"Classified as greeting; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.571,message_0194;message_0178
+msg_064,mute,spam,"Classified as spam; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2425,message_0148
+msg_103,digest,personal,"Classified as personal; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2236,message_0065;message_0066
+msg_031,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.361,message_0227
+msg_057,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5761,message_0059;message_0169
+msg_087,mute,spam,Classified as spam; mute is recommended from the message and recipient context.,0.8086,none
+msg_067,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4631,message_0098;message_0068
+msg_039,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3637,message_0364;message_0051
+msg_082,notify,urgent,Classified as urgent; notify is recommended from the message and recipient context.,0.4725,none
+msg_066,mute,promotion,"Classified as promotion; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.7613,message_0257;message_0402
+msg_049,notify,business_update,"Classified as business update; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.589,message_0154;message_0291
+msg_015,digest,personal,"Classified as personal; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2638,message_0221;message_0023
+msg_051,mute,promotion,"Classified as promotion; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5437,message_0257;message_0402
+msg_097,digest,personal,"Classified as personal; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4001,message_0167;message_0359
+msg_089,digest,unknown,Classified as unknown; digest is recommended from the message and recipient context.,0.4248,none
+msg_053,mute,forward,"Classified as forward; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.2259,message_0161;message_0411
+msg_059,digest,personal,Classified as personal; digest is recommended from the message and recipient context.,0.287,none
+msg_024,mute,promotion,"Classified as promotion; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5437,message_0257;message_0402
+msg_072,mute,scam,"The message combines a credential or payment request with suspicious urgency or a link, so it is muted as a likely scam.",0.82,message_0045;message_0023
+msg_036,mute,business_update,"Classified as business update; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4039,message_0283;message_0281
+msg_076,notify,business_update,"Classified as business update; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4224,message_0286;message_0207
+msg_055,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4117,message_0166
+msg_102,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.6548,message_0371;message_0230
+msg_080,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4618,message_0216;message_0130
+msg_093,mute,scam,"The message combines a credential or payment request with suspicious urgency or a link, so it is muted as a likely scam.",0.82,message_0348;message_0347
+msg_034,mute,forward,"Classified as forward; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5454,message_0013;message_0167
+msg_035,digest,business_update,"Classified as business update; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4055,message_0281;message_0125
+msg_101,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.6069,message_0268;message_0370
+msg_041,notify,business_update,"Classified as business update; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3323,message_0137
+msg_011,mute,greeting,"Classified as greeting; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.6355,message_0014;message_0013
+msg_110,mute,scam,"Classified as scam; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4209,message_0320;message_0238
+msg_095,mute,scam,"Classified as scam; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5271,message_0087;message_0201
+msg_074,mute,spam,"Classified as spam; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5801,message_0223;message_0358
+msg_073,mute,forward,"Classified as forward; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5859,message_0147
+msg_054,mute,spam,"Classified as spam; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.569,message_0220
+msg_068,digest,personal,"Classified as personal; digest is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.3889,message_0191
+msg_100,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5396,message_0362;message_0228
+msg_062,mute,forward,"Classified as forward; mute is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4507,message_0043
+msg_096,digest,personal,Classified as personal; digest is recommended from the message and recipient context.,0.2938,none
+msg_043,mute,forward,Classified as forward; mute is recommended from the message and recipient context.,0.8633,none
+msg_077,notify,event,"Classified as event; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4469,message_0051;message_0403
+msg_081,notify,personal,Classified as personal; notify is recommended from the message and recipient context.,0.3609,none
+msg_025,notify,business_update,"Classified as business update; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.5169,message_0004;message_0239
+msg_084,mute,spam,Classified as spam; mute is recommended from the message and recipient context.,0.8965,none
+msg_022,notify,urgent,"Classified as urgent; notify is recommended from the message and recipient context. Similar messages from this user were checked against past opens, replies, dismissals, and reports.",0.4705,message_0098;message_0068

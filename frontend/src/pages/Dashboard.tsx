@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Activity, Bell, BellRing, ChevronRight, CircleHelp, Command, Database, LayoutDashboard, Search, ShieldAlert, SlidersHorizontal, Sparkles, Zap } from "lucide-react";
+import { Activity, Bell, BellRing, ChevronRight, CircleHelp, Command, Database, Download, LayoutDashboard, Search, ShieldAlert, SlidersHorizontal, Sparkles, Zap } from "lucide-react";
 import ChatBox from "../components/ChatBox";
 import AnalyticsCharts from "../components/AnalyticsCharts";
 import DecisionPanel from "../components/DecisionPanel";
@@ -18,6 +18,10 @@ export default function Dashboard() {
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState("all");
   const searchRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (!selectedPrediction && predictions.length) setSelectedPrediction(predictions[0]);
+  }, [predictions, selectedPrediction]);
 
   useEffect(() => {
     const handleShortcut = (event: KeyboardEvent) => {
@@ -43,6 +47,17 @@ export default function Dashboard() {
   const count = (action: string) => predictions.filter((prediction) => actionLabel(prediction.action) === action).length;
   const avgConfidence = predictions.length ? Math.round(predictions.reduce((sum, item) => sum + item.confidence, 0) / predictions.length * 100) : 0;
   const activeActions = ["notify", "digest", "mute"];
+  const exportPredictions = () => {
+    const columns = ["message_id", "action", "message_type", "reason", "confidence", "evidence_message_ids"] as const;
+    const escape = (value: unknown) => `"${String(value ?? "").replaceAll('"', '""')}"`;
+    const csv = [columns.join(","), ...predictions.map((prediction) => columns.map((column) => escape(prediction[column] ?? (column === "evidence_message_ids" ? "none" : ""))).join(","))].join("\r\n");
+    const url = URL.createObjectURL(new Blob([`\uFEFF${csv}`], { type: "text/csv;charset=utf-8" }));
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "output.csv";
+    link.click();
+    URL.revokeObjectURL(url);
+  };
 
   return (
     <div className="app-layout">
@@ -87,7 +102,7 @@ export default function Dashboard() {
 
           <section className="inbox-toolbar" id="notifications">
             <div><div className="section-eyebrow">MESSAGE STREAM</div><h2>Notifications <span>{filteredPredictions.length}</span></h2></div>
-            <label className="table-search"><Search size={16} /><input ref={searchRef} aria-label="Search notifications" placeholder="Search messages, types, actions…" value={search} onChange={(event) => setSearch(event.target.value)} /><kbd>⌘ K</kbd></label>
+            <div className="toolbar-actions"><label className="table-search"><Search size={16} /><input ref={searchRef} aria-label="Search notifications" placeholder="Search messages, types, actions…" value={search} onChange={(event) => setSearch(event.target.value)} /><kbd>Ctrl K</kbd></label><button className="export-button" type="button" onClick={exportPredictions} disabled={loading || predictions.length === 0}><Download size={15} /> Export CSV</button></div>
           </section>
 
           <section className="workspace-grid inbox-grid">
@@ -98,7 +113,7 @@ export default function Dashboard() {
               {loading ? <div className="feed-empty">Loading notification stream…</div> : filteredPredictions.length === 0 ? <div className="feed-empty">No messages match this view.</div> : <div className="notification-feed">
                 {filteredPredictions.map((prediction) => <NotificationRow key={prediction.message_id} prediction={prediction} selected={selectedPrediction?.message_id === prediction.message_id} onSelect={() => setSelectedPrediction(prediction)} />)}
               </div>}
-              <div className="feed-footer"><span>Showing {filteredPredictions.length} of {predictions.length} scored messages</span><span>Sorted by dataset order</span></div>
+              <div className="feed-footer"><span>Showing {filteredPredictions.length} of {predictions.length} scored messages</span><span>Sorted by message time</span></div>
             </div>
             <DecisionPanel prediction={selectedPrediction} />
           </section>

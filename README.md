@@ -201,16 +201,20 @@ http://localhost:5173
 
 ---
 
-# 📊 Model Evaluation
+# 📊 Model and challenge output
 
-Current Evaluation Metrics
+The router fits separate TF-IDF + logistic regression classifiers for action and message type using the 30 labeled rows in `datasets/sample_messages.csv`. It also uses recipient-level open, reply, dismissal, and report behavior from `users.csv` and `message_events.csv`, and retrieves similar messages from each recipient's history as evidence. A small deterministic safety rule mutes messages that combine credential/payment requests with suspicious links or urgency.
 
-| Metric | Score |
-|---------|------:|
-| Accuracy | **100%** |
-| Precision | **100%** |
-| Recall | **100%** |
-| F1 Score | **100%** |
+The 110 incoming rows in `datasets/messages.csv` do not include ground-truth labels. For that reason, accuracy, precision, recall, and F1 are **not currently measurable**; classifier confidence is not an accuracy score. The 30 example labels are used for fitting and should not be reported as held-out evaluation.
+
+Generate the challenge-format file from the repository root with:
+
+```bash
+cd backend
+python run_pipeline.py
+```
+
+This writes `output.csv` with the required columns: `message_id,action,message_type,reason,confidence,evidence_message_ids`.
 
 ---
 
