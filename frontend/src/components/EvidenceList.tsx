@@ -1,45 +1,6 @@
-type Props = {
-    evidence?: string;
-};
+type Props = { evidence?: string };
 
-export default function EvidenceList({
-    evidence,
-}: Props) {
-
-    if (!evidence) {
-
-        return (
-            <p>No evidence available.</p>
-        );
-
-    }
-
-    const ids = evidence
-        .split(",")
-        .map((id) => id.trim());
-
-    return (
-        <div>
-
-            <h3>Evidence</h3>
-
-            {ids.map((id) => (
-
-                <div
-                    key={id}
-                    style={{
-                        marginTop: "10px",
-                        padding: "10px",
-                        background: "#f3f4f6",
-                        borderRadius: "8px",
-                        cursor: "pointer",
-                    }}
-                >
-                    📄 {id}
-                </div>
-
-            ))}
-
-        </div>
-    );
+export default function EvidenceList({ evidence }: Props) {
+  if (!evidence) return <div><div className="evidence-heading">Evidence</div><p className="decision-empty">No evidence available.</p></div>;
+  return <div><div className="evidence-heading">Evidence</div>{evidence.split(",").map((id) => <div className="evidence-item" key={id}>{id.trim()}</div>)}</div>;
 }
