@@ -1,7 +1,6 @@
-from pathlib import Path
-
-import pandas as pd
 from fastapi import APIRouter
+from app.repositories.dataset_repository import DatasetRepository
+from app.services.ml.model_service import model
 
 router = APIRouter(
     prefix="/predictions",
@@ -9,16 +8,9 @@ router = APIRouter(
 )
 
 
+repo = DatasetRepository()
+
+
 @router.get("/")
 def get_predictions():
-
-    project_root = Path(__file__).resolve().parents[5]
-
-    output_file = project_root / "output.csv"
-
-    if not output_file.exists():
-        return []
-
-    df = pd.read_csv(output_file)
-
-    return df.to_dict(orient="records")
+    return model.predict(repo.messages)

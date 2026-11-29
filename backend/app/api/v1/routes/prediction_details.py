@@ -1,7 +1,6 @@
-from pathlib import Path
-
-import pandas as pd
 from fastapi import APIRouter, HTTPException
+from app.repositories.dataset_repository import DatasetRepository
+from app.services.ml.model_service import model
 
 router = APIRouter(
     prefix="/prediction",
@@ -12,19 +11,8 @@ router = APIRouter(
 @router.get("/{message_id}")
 def get_prediction(message_id: str):
 
-    project_root = Path(__file__).resolve().parents[5]
-
-    output_file = project_root / "output.csv"
-
-    if not output_file.exists():
-        raise HTTPException(
-            status_code=404,
-            detail="output.csv not found",
-        )
-
-    df = pd.read_csv(output_file)
-
-    row = df[df["message_id"] == message_id]
+    repo = DatasetRepository()
+    row = repo.messages[repo.messages["message_id"] == message_id]
 
     if row.empty:
         raise HTTPException(
@@ -32,4 +20,4 @@ def get_prediction(message_id: str):
             detail="Prediction not found",
         )
 
-    return row.iloc[0].to_dict()
+    return model.predict(row)[0]

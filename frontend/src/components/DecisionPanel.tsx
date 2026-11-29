@@ -1,16 +1,17 @@
+import { ArrowUpRight, Sparkles } from "lucide-react";
 import type { Prediction } from "../types/prediction";
 import EvidenceList from "./EvidenceList";
 
 type Props = { prediction: Prediction | null };
 
 export default function DecisionPanel({ prediction }: Props) {
-  return <aside className="panel"><div className="panel-heading"><h2 className="panel-title">AI decision</h2><span className="table-kicker">Review</span></div>
-    {!prediction ? <p className="decision-empty">Select a notification to inspect its decision, confidence, and evidence trail.</p> : <div className="detail-list">
-      <div className="detail-item"><div className="detail-label">Message ID</div><p className="detail-value">{prediction.message_id}</p></div>
-      <div className="detail-item"><div className="detail-label">Action</div><p className="detail-value decision-action">{prediction.action}</p></div>
-      <div className="detail-item"><div className="detail-label">Message type</div><p className="detail-value">{prediction.message_type}</p></div>
-      <div className="detail-item"><div className="detail-label">Confidence</div><p className="detail-value">{(prediction.confidence * 100).toFixed(2)}%</p></div>
-      <div className="detail-item"><div className="detail-label">Reason</div><p className="detail-value">{prediction.reason}</p></div>
+  return <aside className="panel decision-panel">
+    <div className="decision-panel-heading"><div><div className="section-eyebrow">MODEL REVIEW</div><h2>Decision detail</h2></div><span className="review-mark"><Sparkles size={16} /></span></div>
+    {!prediction ? <div className="decision-placeholder"><span><ArrowUpRight size={18} /></span><strong>Select a message</strong><p>See its preview, suggested action, and model confidence here.</p></div> : <div className="decision-detail">
+      <div className="decision-message"><span className="decision-message-label">MESSAGE PREVIEW</span><p>{prediction.message_text || "No message text available."}</p><span className="decision-message-id">{prediction.message_id}</span></div>
+      <div className="decision-recommendation"><span className="decision-message-label">SUGGESTED ACTION</span><strong>{prediction.action.replaceAll("_", " ")}</strong><span className="recommend-type">{prediction.message_type.replaceAll("_", " ")}</span></div>
+      <div className="confidence-detail"><div><span>MODEL CONFIDENCE</span><strong>{(prediction.confidence * 100).toFixed(1)}%</strong></div><div className="confidence-track"><i style={{ width: `${Math.max(4, Math.min(100, prediction.confidence * 100))}%` }} /></div><p>Classifier score; it is not a measured accuracy.</p></div>
+      <div className="decision-reason"><span className="decision-message-label">WHY THIS LABEL</span><p>{prediction.reason}</p></div>
       <EvidenceList evidence={prediction.evidence_message_ids} />
     </div>}
   </aside>;

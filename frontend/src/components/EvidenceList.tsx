@@ -1,6 +1,6 @@
-type Props = { evidence?: string };
+type Props = { evidence?: string | string[] };
 
 export default function EvidenceList({ evidence }: Props) {
-  if (!evidence) return <div><div className="evidence-heading">Evidence</div><p className="decision-empty">No evidence available.</p></div>;
-  return <div><div className="evidence-heading">Evidence</div>{evidence.split(",").map((id) => <div className="evidence-item" key={id}>{id.trim()}</div>)}</div>;
+  const items = Array.isArray(evidence) ? evidence : (evidence || "").split(",").map((id) => id.trim()).filter(Boolean);
+  return <div className="evidence-block"><div className="evidence-heading">RELATED EXAMPLES</div>{items.length ? items.map((id) => <div className="evidence-item" key={id}>{id}</div>) : <p className="evidence-empty">No labeled reference example was attached to this prediction.</p>}</div>;
 }

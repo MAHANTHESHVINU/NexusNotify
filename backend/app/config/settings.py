@@ -14,6 +14,8 @@ class Settings(BaseSettings):
     OLLAMA_HOST: str | None = "http://localhost:11434"
     LLM_PROVIDER: str = "ollama"
     GROQ_API_KEY: str = ""
+    GEMINI_API_KEY: str = ""
+    GEMINI_MODEL: str = "gemini-3.8-flash"
     LLM_MODEL: str = "llama3.2"
     EMBEDDING_MODEL: str = "nomic-embed-text"
 
